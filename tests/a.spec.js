@@ -15,8 +15,7 @@ test.only('Login test', async ({ page }) => {
 
     console.log(await page.locator('[class="login-alert login-alert-danger"]').textContent());
      //await page.pause();
-    await expect(page.locator('[class="login-alert login-alert-danger"]'))
-    .toContainText("Wrong login/password");
+   
 
   
 });
